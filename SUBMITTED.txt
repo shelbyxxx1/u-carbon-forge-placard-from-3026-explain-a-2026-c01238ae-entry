@@ -1,0 +1,7 @@
+submission: 01a23206-9ecc-7247-a8c7-7ecae96b237e
+competition: u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae
+repo: https://github.com/shelbyxxx1/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae-entry
+source: bundle:8a2edc38ec99fa626d5325ad1a451058312cf7a2
+commit: 341cb82ecff40728f6aa1419afe5c51166583e30
+submitted_at: 2026-12-01T14:33:44Z
+placard: This 2026 kitchen sponge lifted food from plates with one porous face and scrubbed it with another; it was stored damp beside the sink until its smell became an unofficial replacement date.
